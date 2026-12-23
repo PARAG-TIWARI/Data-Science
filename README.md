@@ -14,6 +14,15 @@ This repository documents work across the data-analysis workflow: loading datase
 | Seoul Bike Data Analysis | Hourly rental patterns and weather/season exploration | Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn | [Project report](project/SeoulBikeData_Analysis/README.md) · [Notebook](project/SeoulBikeData_Analysis/analysis.ipynb) |
 | Olympic Data Analysis Web App | Interactive exploration of Olympic history | Python, Pandas, Streamlit, Plotly, Seaborn, Matplotlib | [Standalone application repository](https://github.com/PARAG-TIWARI/olympic-data-analysis-web-app) · [Live application](https://olympic-data-analysis-web-app-am3jfyvy4gxsad7yi4xbug.streamlit.app/) |
 
+## Featured insurance analytics portfolio
+
+A new two-part case study aligned to insurance data analyst roles, covering underwriting portfolio performance and claims severity/geographic risk.
+
+- **Power BI + SQL + Python:** [Underwriting Portfolio Performance](swiss-re-insurance-analytics/README.md)
+- **Tableau + SQL + Python:** [Claims Severity & Geographic Risk](swiss-re-insurance-analytics/tableau/README.md)
+- Includes a deterministic synthetic-data generator, PostgreSQL schema and analysis queries, data-quality checks, Python KPI pipeline, DAX measures, Tableau calculations, and interview communication notes.
+- All records are synthetic and are not Swiss Re data.
+
 ## What this repository demonstrates
 
 ### Data analysis
