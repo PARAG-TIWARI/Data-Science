@@ -1,0 +1,20 @@
+name: Insurance analytics checks
+on:
+  push:
+    paths:
+      - 'swiss-re-insurance-analytics/**'
+  pull_request:
+    paths:
+      - 'swiss-re-insurance-analytics/**'
+jobs:
+  analytics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r swiss-re-insurance-analytics/requirements.txt
+      - run: cd swiss-re-insurance-analytics && python scripts/generate_synthetic_data.py
+      - run: cd swiss-re-insurance-analytics && python src/run_analysis.py
+      - run: cd swiss-re-insurance-analytics && pytest -q

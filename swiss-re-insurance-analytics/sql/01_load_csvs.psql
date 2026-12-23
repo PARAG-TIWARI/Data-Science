@@ -1,0 +1,4 @@
+-- Run from this project directory after running scripts/generate_synthetic_data.py.
+\copy customers FROM 'data/customers.csv' WITH (FORMAT csv, HEADER true);
+\copy policies FROM 'data/policies.csv' WITH (FORMAT csv, HEADER true);
+\copy claims FROM 'data/claims.csv' WITH (FORMAT csv, HEADER true);
